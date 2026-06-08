@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Financeira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Calculadora Financeira</h1>
+
+    <select id="tipo">
+        <option value="investimento">Investimento</option>
+        <option value="emprestimo">Empréstimo</option>
+    </select>
+
+    <input type="text" id="cliente" placeholder="Nome do cliente">
+    <input type="email" id="email" placeholder="Email do cliente">
+
+    <input type="number" id="capital" placeholder="Valor / Capital (R$)">
+    <input type="number" id="taxa" placeholder="Taxa (%) ao mês">
+    <input type="number" id="tempo" placeholder="Tempo (meses)">
+    <input type="number" id="aporte" placeholder="Aporte mensal (investimento)">
+
+    <button onclick="calcular()">Calcular</button>
+
+    <p id="erro" class="erro"></p>
+    <h2 id="resultado"></h2>
+
+    <hr>
+
+    <h3>Testes de Software</h3>
+
+    <button onclick="testeDummy()">Teste Dummy</button>
+    <button onclick="testeStub()">Teste Stub</button>
+    <button onclick="testeAcessoSimulado()">Acesso Simulado</button>
+    <button onclick="testeFake()">Teste Fake</button>
+
+    <p id="testeResultado"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
